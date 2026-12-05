@@ -1,0 +1,13 @@
+"Variable","Effect","F_stat","p_value","eta_p2"
+"RF-MT (mm)","Time (Day 1 vs Day 7)","F(1, 398) = 823.04","<0.001",0.674
+"RF-MT (mm)","Group (ICUAW vs Non-ICUAW)","F(1, 398) = 0.91","0.342",0.002
+"RF-MT (mm)","Time x Group Interaction","F(1, 398) = 56.86","<0.001",0.125
+"VITH (mm)","Time (Day 1 vs Day 7)","F(1, 398) = 756.52","<0.001",0.655
+"VITH (mm)","Group (ICUAW vs Non-ICUAW)","F(1, 398) = 0.16","0.694",0
+"VITH (mm)","Time x Group Interaction","F(1, 398) = 64.70","<0.001",0.14
+"RF-CSA (cm2)","Time (Day 1 vs Day 7)","F(1, 398) = 878.28","<0.001",0.688
+"RF-CSA (cm2)","Group (ICUAW vs Non-ICUAW)","F(1, 398) = 0.50","0.478",0.001
+"RF-CSA (cm2)","Time x Group Interaction","F(1, 398) = 69.67","<0.001",0.149
+"Albumin (g/dL)","Time (Day 1 vs Day 7)","F(1, 398) = 905.94","<0.001",0.695
+"Albumin (g/dL)","Group (ICUAW vs Non-ICUAW)","F(1, 398) = 83.15","<0.001",0.173
+"Albumin (g/dL)","Time x Group Interaction","F(1, 398) = 24.81","<0.001",0.059

@@ -1,0 +1,4 @@
+"Measure","Apparent","Optimism","Optimism_Corrected"
+"AUC",0.878,0.014,0.865
+"Calibration Slope",1,0.089,0.911
+"Brier Score",0.14,-0.011,0.151
