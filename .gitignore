@@ -6,3 +6,6 @@
 .DS_Store
 Thumbs.db
 ~$*
+
+# Regenerated model objects (rebuilt by the pipeline)
+*.rds
