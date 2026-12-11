@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Clinical Prediction Nomogram for ICU-Acquired Weakness in Sepsis (R)"
+abstract: "TRIPOD-guided R pipeline to develop, internally validate and present a clinical prediction nomogram: mixed ANOVA, univariable screening, backward elimination, bootstrap optimism correction, calibration, decision curve analysis and a ggplot2 nomogram."
+authors:
+  - family-names: "Elnemr"
+    given-names: "Islam Elsayed"
+    orcid: "https://orcid.org/0000-0002-4415-7304"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/IslamElnemr/icuaw-sepsis-nomogram"
+keywords:
+  - "biostatistics"
+  - "R"
+  - "reproducible research"
+  - "synthetic data"
+  - "clinical prediction model"
+  - "nomogram"
+  - "TRIPOD"
+  - "bootstrap validation"
+  - "calibration"
+  - "decision curve analysis"
+  - "sepsis"
+  - "critical care"

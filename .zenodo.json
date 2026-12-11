@@ -1,0 +1,27 @@
+{
+  "title": "Clinical Prediction Nomogram for ICU-Acquired Weakness in Sepsis (R)",
+  "description": "TRIPOD-guided R pipeline to develop, internally validate and present a clinical prediction nomogram: mixed ANOVA, univariable screening, backward elimination, bootstrap optimism correction, calibration, decision curve analysis and a ggplot2 nomogram. Synthetic data modelled on a real clinical research project; original data withheld for confidentiality.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Elnemr, Islam Elsayed",
+      "orcid": "0000-0002-4415-7304"
+    }
+  ],
+  "keywords": [
+    "biostatistics",
+    "R",
+    "reproducible research",
+    "synthetic data",
+    "clinical prediction model",
+    "nomogram",
+    "TRIPOD",
+    "bootstrap validation",
+    "calibration",
+    "decision curve analysis",
+    "sepsis",
+    "critical care"
+  ]
+}
