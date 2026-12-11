@@ -1,5 +1,7 @@
 # Clinical Prediction Nomogram for ICU-Acquired Weakness (ICUAW) in Sepsis (R)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24869229.svg)](https://doi.org/10.5281/zenodo.24869229)
+
 A **TRIPOD-compliant**, end-to-end R biostatistical pipeline for developing, internally validating, and visualizing a clinical prediction **nomogram** combining **muscle ultrasonography** (Rectus Femoris Cross-Sectional Area, RF-MT, VITH) and **inflammatory/nutritional biomarkers** (Albumin, CRP, Procalcitonin) to predict **ICU-Acquired Weakness (ICUAW, MRC sum score < 48)** in adult septic ICU patients.
 
 > **Synthetic Teaching Dataset Notice:**
